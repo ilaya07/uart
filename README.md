@@ -116,7 +116,9 @@ PASS/FAIL messages are automatically generated.
 
 ## Simulation Waveform
 
-![Waveform](sim/waveform.png)
+
+<img width="928" height="403" alt="uart_waveform" src="https://github.com/user-attachments/assets/21004eb2-6085-486d-adef-f013b3162fe0" />
+
 
 The waveform demonstrates:
 
