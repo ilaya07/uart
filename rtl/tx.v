@@ -31,7 +31,7 @@ always @(posedge clk or posedge reset) begin
 
         else if (busy && baud_tick) begin
             if (bit_cnt == 4'd9) begin
-                tx   <= 1'b1;
+                tx   <= 1'b1; // represent the last bit  as 1 to stop bit
                 busy <= 1'b0;
                 done <= 1'b1;
             end else begin
